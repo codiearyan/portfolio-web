@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy",
   description: `How ${DATA.name} handles data when helping businesses integrate WhatsApp messaging.`,
   alternates: { canonical: "/privacy" },
+  robots: { index: false, follow: true },
 };
 
 const CONTENT = `

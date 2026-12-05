@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Data Deletion",
   description: `How to request deletion of your data from ${DATA.name}'s WhatsApp messaging services.`,
   alternates: { canonical: "/data-deletion" },
+  robots: { index: false, follow: true },
 };
 
 const CONTENT = `

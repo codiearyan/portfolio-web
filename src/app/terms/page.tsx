@@ -6,6 +6,7 @@ export const metadata: Metadata = {
   title: "Terms of Service",
   description: `Terms for the WhatsApp messaging integration services provided by ${DATA.name}.`,
   alternates: { canonical: "/terms" },
+  robots: { index: false, follow: true },
 };
 
 const CONTENT = `
